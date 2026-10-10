@@ -21,8 +21,6 @@ export interface EditableLineItem {
 
 const items = defineModel<EditableLineItem[]>({ required: true });
 
-const props = defineProps<{ defaultDate?: string }>();
-
 function isValidHours(value: string): boolean {
     try {
         parseHM(value);
@@ -53,7 +51,7 @@ function addRow(): void {
         ...items.value,
         {
             key: crypto.randomUUID(),
-            work_date: props.defaultDate ?? new Date().toISOString().slice(0, 10),
+            work_date: items.value.at(-1)?.work_date || new Date().toISOString().slice(0, 10),
             description: '',
             hours: '0:00',
             source: 'manual',

@@ -397,10 +397,7 @@ async function remove(): Promise<void> {
         <h2 style="font-size: var(--font-size-lg); margin-bottom: .5rem">
           Line items
         </h2>
-        <LineItemTable
-          v-model="items"
-          :default-date="form.issue_date"
-        />
+        <LineItemTable v-model="items" />
       </div>
 
       <div
