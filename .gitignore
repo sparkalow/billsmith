@@ -9,3 +9,4 @@ data/**/*.db-wal
 .idea/
 *.tsbuildinfo
 _planning/
+mine
