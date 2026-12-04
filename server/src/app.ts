@@ -6,7 +6,7 @@
  *
  * One process serves everything, in development and production alike. In dev, Vite
  * runs in middleware mode inside this server; in production the same routes serve
- * client/dist. That means one origin (:3000) either way — no proxy, no CORS, and no
+ * client/dist. That means one origin (the server's PORT) either way — no proxy, no CORS, and no
  * class of bug that only appears in one mode.
  */
 

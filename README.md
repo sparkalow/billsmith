@@ -12,7 +12,7 @@ deployed anywhere. There is no authentication.
 ```bash
 npm install
 npm run db:migrate     # create/upgrade the database and seed defaults
-npm run dev            # everything on http://localhost:3000
+npm run dev            # everything on http://localhost:3000 (or $PORT)
 ```
 
 One process, one port. In development the Fastify server runs Vite in middleware
@@ -21,7 +21,7 @@ HMR works as normal. Production is the same server serving `client/dist`:
 
 ```bash
 npm run build          # build the client into client/dist
-npm start              # NODE_ENV=production, also on :3000
+npm start              # NODE_ENV=production, also on :3000 (or $PORT)
 ```
 
 Fastify matches its own routes before Vite sees a request, so `/api/*` always resolves

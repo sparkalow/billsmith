@@ -34,7 +34,7 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
         });
     } catch (err) {
         throw new ApiError(
-            `Cannot reach the API server. Is it running on port 3000? (${(err as Error).message})`,
+            `Cannot reach the API server. Is it running on ${window.location.host}? (${(err as Error).message})`,
             0,
         );
     }
